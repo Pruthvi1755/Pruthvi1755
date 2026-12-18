@@ -1,4 +1,4 @@
-<img data-importer="image" align="right" height="300" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExanR4bXU2cDl0aml3dnpmYWR1cmFuenJod2Vlc3p0Y3p3MG16dHdiNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/osm7o1nCvv7pR7AyGO/giphy.gif"  />
+
 
 ###
 
@@ -61,11 +61,6 @@
 
 ###
 
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
 
 ###
 
